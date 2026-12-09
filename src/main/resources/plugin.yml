@@ -1,0 +1,5 @@
+name: SpearChargeMeter
+version: 1.0.0
+main: com.example.spearchargemeter.SpearChargeMeter
+api-version: '1.21.11'
+description: 1.21.11の槍を構えている間に移動速度と突撃ランクを表示するプラグイン
